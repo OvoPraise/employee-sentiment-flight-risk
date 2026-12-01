@@ -1,0 +1,14 @@
+from,year_month,negative_emails,total_emails_month,negative_share_pct
+johnny.palmer@enron.com,2010-02,5,18,27.8
+john.arnold@enron.com,2010-06,4,15,26.7
+sally.beck@enron.com,2010-07,4,14,28.6
+eric.bass@enron.com,2010-09,4,15,26.7
+bobette.riner@ipgdirect.com,2010-11,6,16,37.5
+rhonda.denton@enron.com,2010-11,4,9,44.4
+johnny.palmer@enron.com,2011-02,4,17,23.5
+lydia.delgado@enron.com,2011-02,4,21,19.0
+sally.beck@enron.com,2011-03,5,12,41.7
+lydia.delgado@enron.com,2011-05,4,25,16.0
+rhonda.denton@enron.com,2011-06,4,12,33.3
+bobette.riner@ipgdirect.com,2011-07,5,14,35.7
+lydia.delgado@enron.com,2011-12,6,17,35.3
